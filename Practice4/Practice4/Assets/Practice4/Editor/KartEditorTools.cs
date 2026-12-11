@@ -22,6 +22,7 @@ public static class KartEditorTools
             SessionState.EraseString("Practice4.Task");
             if (task == "verify") new GameObject("Verification / temporary").AddComponent<KartProbe>();
             if (task == "record") new GameObject("Recording / temporary").AddComponent<KartRecording>();
+            if (task == "preview") new GameObject("Demo driver / temporary").AddComponent<KartRecording>().CaptureFrames = false;
             if (task == "course") new GameObject("Course checks / temporary").AddComponent<KartCourseProbe>();
         };
     }
@@ -120,6 +121,10 @@ public static class KartEditorTools
                     typeof(Editor).Assembly.GetType("UnityEditor.LogEntries")?.GetMethod("Clear")?.Invoke(null, null);
                     break;
                 case "record": Record(); break;
+                case "preview":
+                    EditorSceneManager.OpenScene(KartSceneBuilder.ScenePath); GameView();
+                    SessionState.SetString("Practice4.Task", "preview"); EditorApplication.isPlaying = true;
+                    break;
                 case "course": CourseChecks(); break;
                 case "overview": KartCourseProbe.Overview(); break;
                 case "inspect":

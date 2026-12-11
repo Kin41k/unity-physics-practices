@@ -92,12 +92,18 @@ Neon Park — замкнутая трасса со слаломом, трамп�
 
 **Управление:** WASD — газ, тормоз и руль; Space — ручник; R/C — старт трассы; T — учебный полигон; V — камера; Tab — параметры.
 
+**Геймплей — 54 секунды, 720p / 30 fps.** Непрерывный проезд слалома, прыжок с приземлением, занос с ручником, две шпильки, разгон и торможение. Ниже — короткое анимированное превью; по нажатию открывается полный MP4.
+
+[![Анимированное превью геймплея картинга](Practice4/Practice4/Documentation/Practice4-Gameplay.gif)](Practice4/Practice4/Documentation/Practice4-Demo.mp4)
+
+[Открыть / скачать полное видео MP4](Practice4/Practice4/Documentation/Practice4-Demo.mp4)
+
 - [Игровые скрипты с русскими комментариями](Practice4/Practice4/Assets/Practice4/Scripts)
 - [Подробный разбор методов и параметров](Practice4/Practice4/Documentation/SCRIPTS_RU.md)
 - [Рассказ и ответы для защиты](Practice4/Practice4/Documentation/ORAL_ANSWERS_RU.md)
 - [Общий вид трассы](Practice4/Practice4/Documentation/Practice4-TrackOverview.png)
 - [20 проверок физики](Practice4/Practice4/Documentation/verification.txt) · [12 проверок полосы препятствий](Practice4/Practice4/Documentation/course-verification.txt)
-- [Демонстрация физики MP4](Practice4/Practice4/Documentation/Practice4-Demo.mp4) — записана на полигоне до добавления Neon Park
+- [Видео геймплея MP4](Practice4/Practice4/Documentation/Practice4-Demo.mp4) — актуальная трасса и HUD; демонстрационный водитель управляет через штатный ввод
 - [Итоговый отчёт](Practice4/Practice4/Documentation/STATUS.md) · [Ассеты и лицензия](Practice4/Practice4/Documentation/ASSET_SOURCES.md)
 
 ## Проверки и сборка

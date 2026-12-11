@@ -1,0 +1,3 @@
+Neon Park gameplay; 1280x720; 30 fps; H.264 / yuv420p; duration=54.0 s
+completed=True; frames=1620; fps=30; point=431/432; maxRearSlip=3,20; airborne=0,71
+Continuous drive using SetInput only; current HUD, no minimap.
