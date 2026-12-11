@@ -1,0 +1,3 @@
+frames=1038; shots=7; hits=6; completed=True
+Movement: W/S/D/A; elevation: Up/Down; yaw: E/Q; camera: F; Space and aimed shots; actual moving target collisions.
+Recorded in an isolated temporary project copy; original Unity project/settings unchanged.

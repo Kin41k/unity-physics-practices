@@ -1,0 +1,5 @@
+PASS Practice 1: public ranged GET 206; video/mp4; 32-byte stream probe; native GitHub attachment; full local MP4 decode passed
+PASS Practice 2: public ranged GET 206; video/mp4; 32-byte stream probe; native GitHub attachment; full local MP4 decode passed
+PASS Practice 3: public ranged GET 206; video/mp4; 32-byte stream probe; native GitHub attachment; full local MP4 decode passed
+PASS Practice 4: public ranged GET 206; video/mp4; 32-byte stream probe; native GitHub attachment; full local MP4 decode passed
+PASS GitHub Markdown API: 4 native video players with controls

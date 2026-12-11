@@ -54,6 +54,10 @@
 
 <img src="Practice1/My%20project/Documentation/Captures/final-overview.png" alt="Пушка, прогноз траектории и летающие мишени" width="100%">
 
+**Видео геймплея**
+
+https://github.com/user-attachments/assets/3e7096c3-b485-4210-99b8-c046203c68d7
+
 - [Игровые скрипты](Practice1/My%20project/Assets/Scripts)
 - [Управление и объяснения](Practice1/My%20project/Documentation/README_RU.md)
 - [Результаты проверки](Practice1/My%20project/Documentation/STATUS.md)
@@ -65,9 +69,12 @@
 
 <img src="Practice2/Practice2/Documentation/Practice2-Start.png" alt="Дрон на старте трассы с шестью бирюзовыми рамками" width="100%">
 
+**Видео геймплея**
+
+https://github.com/user-attachments/assets/bc49e395-8e08-4d7b-971f-f5bad3c5e0c8
+
 - [Игровые скрипты](Practice2/Practice2/Assets/Practice2/Scripts)
 - [Управление и разбор компонентов](Practice2/Practice2/Documentation/README_RU.md)
-- [Демонстрация MP4](Practice2/Practice2/Documentation/Practice2-Demo.mp4)
 - [Отчёт Play Mode](Practice2/Practice2/Documentation/verification.txt)
 
 ## 03 · Самолёт «Кукурузник»
@@ -76,10 +83,13 @@
 
 <img src="Practice3/Practice3/Documentation/Practice3-Start.jpg" alt="Биплан на взлётной полосе" width="100%">
 
+**Видео геймплея**
+
+https://github.com/user-attachments/assets/dddc968f-7dfa-4315-8357-41b319ca1a81
+
 - [Игровые скрипты](Practice3/Practice3/Assets/Practice3/Scripts)
 - [Подробный разбор методов](Practice3/Practice3/Documentation/SCRIPTS_RU.md)
 - [Принцип работы и ответы к защите](Practice3/Practice3/Documentation/ORAL_ANSWERS_RU.md)
-- [Демонстрация MP4](Practice3/Practice3/Documentation/Practice3-Demo.mp4)
 - [Результаты проверки](Practice3/Practice3/Documentation/STATUS.md)
 
 ## 04 · Картинг / Neon Park
@@ -92,18 +102,15 @@ Neon Park — замкнутая трасса со слаломом, трамп�
 
 **Управление:** WASD — газ, тормоз и руль; Space — ручник; R/C — старт трассы; T — учебный полигон; V — камера; Tab — параметры.
 
-**Геймплей — 54 секунды, 720p / 30 fps.** Непрерывный проезд слалома, прыжок с приземлением, занос с ручником, две шпильки, разгон и торможение. Ниже — короткое анимированное превью; по нажатию открывается полный MP4.
+**Видео геймплея**
 
-[![Анимированное превью геймплея картинга](Practice4/Practice4/Documentation/Practice4-Gameplay.gif)](Practice4/Practice4/Documentation/Practice4-Demo.mp4)
-
-[Открыть / скачать полное видео MP4](Practice4/Practice4/Documentation/Practice4-Demo.mp4)
+https://github.com/user-attachments/assets/6ff9ee9c-d73e-4997-91f7-aaa457b7ad1c
 
 - [Игровые скрипты с русскими комментариями](Practice4/Practice4/Assets/Practice4/Scripts)
 - [Подробный разбор методов и параметров](Practice4/Practice4/Documentation/SCRIPTS_RU.md)
 - [Рассказ и ответы для защиты](Practice4/Practice4/Documentation/ORAL_ANSWERS_RU.md)
 - [Общий вид трассы](Practice4/Practice4/Documentation/Practice4-TrackOverview.png)
 - [20 проверок физики](Practice4/Practice4/Documentation/verification.txt) · [12 проверок полосы препятствий](Practice4/Practice4/Documentation/course-verification.txt)
-- [Видео геймплея MP4](Practice4/Practice4/Documentation/Practice4-Demo.mp4) — актуальная трасса и HUD; демонстрационный водитель управляет через штатный ввод
 - [Итоговый отчёт](Practice4/Practice4/Documentation/STATUS.md) · [Ассеты и лицензия](Practice4/Practice4/Documentation/ASSET_SOURCES.md)
 
 ## Проверки и сборка
