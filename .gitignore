@@ -7,6 +7,7 @@
 !/Practice1/
 !/Practice2/
 !/Practice3/
+!/Practice4/
 
 /Practice1/*
 !/Practice1/My project/
@@ -14,6 +15,8 @@
 !/Practice2/Practice2/
 /Practice3/*
 !/Practice3/Practice3/
+/Practice4/*
+!/Practice4/Practice4/
 
 /Practice1/My project/*
 !/Practice1/My project/Assets/
@@ -31,6 +34,12 @@
 !/Practice3/Practice3/ProjectSettings/
 !/Practice3/Practice3/Documentation/
 !/Practice3/Practice3/.gitignore
+/Practice4/Practice4/*
+!/Practice4/Practice4/Assets/
+!/Practice4/Practice4/Packages/
+!/Practice4/Practice4/ProjectSettings/
+!/Practice4/Practice4/Documentation/
+!/Practice4/Practice4/.gitignore
 
 # Пакеты Unity восстановятся по manifest и lock; локальные инструменты разработки не нужны.
 **/Packages/*

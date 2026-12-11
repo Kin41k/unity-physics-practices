@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/images/banner.svg" alt="Unity Physics Lab — три практики по игровой физике" width="100%">
+  <img src="docs/images/banner.svg" alt="Unity Physics Lab — четыре практики по игровой физике" width="100%">
 </p>
 
 <p align="center">
-  <strong>Баллистика · Управление дроном · Аэродинамика самолёта</strong><br>
-  Три самостоятельных проекта Unity с исходным кодом, сценами и инструкциями.
+  <strong>Баллистика · Управление дроном · Аэродинамика самолёта · Картинг</strong><br>
+  Четыре самостоятельных проекта Unity с исходным кодом, сценами и инструкциями.
 </p>
 
 ---
@@ -16,6 +16,7 @@
 | **01 · Пушка и мишени** | Настройка выстрела, сопротивление воздуха, ветер, прогноз траектории и поражение мишеней | **6000.0.48f1** | [Проект](Practice1/My%20project) · [Инструкция](Practice1/My%20project/Documentation/README_RU.md) |
 | **02 · Дрон сквозь рамки** | Тяга, тангаж, крен и рыскание, отключаемая стабилизация, последовательное прохождение шести рамок | **6000.3.28f1** | [Проект](Practice2/Practice2) · [Инструкция](Practice2/Practice2/Documentation/README_RU.md) |
 | **03 · Самолёт «Кукурузник»** | Четыре аэродинамические поверхности, двигатель, взлёт, устойчивый полёт, сваливание и восстановление | **6000.3.28f1** | [Проект](Practice3/Practice3) · [Инструкция](Practice3/Practice3/Documentation/README_RU.md) |
+| **04 · Картинг / Neon Park** | Силы четырёх шин, фрикционный круг, двигатель с инерцией, ручник, слалом, трамплин и шпильки для заноса | **6000.3.28f1** | [Проект](Practice4/Practice4) · [Инструкция](Practice4/Practice4/Documentation/README_RU.md) |
 
 ## Быстрый запуск
 
@@ -32,6 +33,7 @@
    Practice1/My project
    Practice2/Practice2
    Practice3/Practice3
+   Practice4/Practice4
    ```
 
 4. Дождитесь импорта ассетов и восстановления пакетов. При первом открытии нужен доступ к интернету.
@@ -42,6 +44,7 @@
 | 01 | `Assets/Scenes/01-CannonAndTargets.unity` |
 | 02 | `Assets/Scenes/Practice 2.unity` |
 | 03 | `Assets/Scenes/Practice 3.unity` |
+| 04 | `Assets/Scenes/Practice 4.unity` |
 
 > Корневая папка репозитория объединяет работы. Открывать в Unity нужно вложенную папку выбранного проекта. Для первой практики используйте указанную для неё версию редактора.
 
@@ -79,6 +82,24 @@
 - [Демонстрация MP4](Practice3/Practice3/Documentation/Practice3-Demo.mp4)
 - [Результаты проверки](Practice3/Practice3/Documentation/STATUS.md)
 
+## 04 · Картинг / Neon Park
+
+Картинг на одном Rigidbody массой 220 кг. Четыре точки шин рассчитывают продольные и боковые силы, ограниченные фрикционным кругом μN. Двигатель учитывает кривую момента, инерцию маховика и нагрузку ведущей оси. Ручник отключает боковую жёсткость задних шин, позволяя входить в поворот в заносе.
+
+Neon Park — замкнутая трасса со слаломом, трамплином, рампой приземления и двумя шпильками. Для опытов с параметрами сохранён отдельный полигон. На экране — мини-карта, телеметрия шин и двигателя; настройки доступны во время игры.
+
+<img src="Practice4/Practice4/Documentation/Practice4-Course.png" alt="Картинг на старте Neon Park с цветными арками, слаломом и мини-картой" width="100%">
+
+**Управление:** WASD — газ, тормоз и руль; Space — ручник; R/C — старт трассы; T — учебный полигон; V — камера; Tab — параметры.
+
+- [Игровые скрипты с русскими комментариями](Practice4/Practice4/Assets/Practice4/Scripts)
+- [Подробный разбор методов и параметров](Practice4/Practice4/Documentation/SCRIPTS_RU.md)
+- [Рассказ и ответы для защиты](Practice4/Practice4/Documentation/ORAL_ANSWERS_RU.md)
+- [Общий вид трассы](Practice4/Practice4/Documentation/Practice4-TrackOverview.png)
+- [20 проверок физики](Practice4/Practice4/Documentation/verification.txt) · [12 проверок полосы препятствий](Practice4/Practice4/Documentation/course-verification.txt)
+- [Демонстрация физики MP4](Practice4/Practice4/Documentation/Practice4-Demo.mp4) — записана на полигоне до добавления Neon Park
+- [Итоговый отчёт](Practice4/Practice4/Documentation/STATUS.md) · [Ассеты и лицензия](Practice4/Practice4/Documentation/ASSET_SOURCES.md)
+
 ## Проверки и сборка
 
 В проектах сохранены инструменты редактора для воспроизводимых проверок и сборки Windows:
@@ -88,6 +109,7 @@
 | 01 | `Practice 01 → Verify ballistics` | `Practice 01 → Build Windows player` |
 | 02 | `Practice 2 → Run flight checks` | `Practice 2 → Build Windows player` |
 | 03 | `Practice 3 → Run flight checks` | `Practice 3 → Build Windows player` |
+| 04 | `Practice 4 → Run driving checks` и `Run obstacle course checks` | `Practice 4 → Build Windows player` |
 
 Результат сборки появится в локальной папке `Build` соответствующего проекта. Для сборки нужен модуль Windows Build Support выбранной версии Unity. Кнопки повторного создания сцен предназначены для разработки и перезаписывают расстановку объектов.
 
@@ -97,6 +119,7 @@
 Practice1/My project/
 Practice2/Practice2/
 Practice3/Practice3/
+Practice4/Practice4/
   Assets/           # код, сцены, модели, материалы и .meta
   Packages/         # зависимости Unity
   ProjectSettings/  # настройки проекта и версия редактора
@@ -110,5 +133,6 @@ Practice3/Practice3/
 - **Практика 1:** модели Kenney, CC0 — [источники и лицензии](Practice1/My%20project/Documentation/ASSET_SOURCES.md).
 - **Практика 2:** Drone by NateGazzard, CC BY 3.0 — [атрибуция](Practice2/Practice2/Assets/Practice2/Art/NOTICE.txt).
 - **Практика 3:** процедурная модель биплана и окружение созданы в коде проекта.
+- **Практика 4:** картинг Kenney Car Kit 3.1, CC0; трасса и окружение создаются в коде — [источники и лицензия](Practice4/Practice4/Documentation/ASSET_SOURCES.md).
 
 У сторонних моделей сохраняются их собственные лицензии и требования к атрибуции.

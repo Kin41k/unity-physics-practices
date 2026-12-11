@@ -1,0 +1,21 @@
+Unity 6000.3.28f1; fixed step=0,010s
+PASS One Rigidbody and four tyre points
+PASS Low center of mass and frictionless chassis
+PASS Input System Move + Handbrake read keyboard
+PASS 12 s acceleration: speed=18,060m/s, RPM=4900,8
+PASS Speed approaches limiter: 12s=18,060, 24s=18,281
+PASS Full brake stops in 4 s: speed=0,0000
+PASS Brake does not reverse: speed=0,00000
+PASS Steering changes heading in 1.5 s: 35,30deg
+PASS Kart does not roll over
+PASS Lower mu gives wider path: normal=36,29deg; low grip=13,05deg
+PASS Heavier flywheel slows acceleration: normal=10,874; 5J=5,901m/s
+PASS Handbrake increases rear lateral speed: normal=0,170, handbrake=13,711
+PASS Releasing handbrake restores lateral grip: slip=0,000m/s
+PASS Every tyre force remains inside friction circle
+PASS Rear Fy is zero while handbrake is held
+PASS RPM remains at or below MaxRpm under power on flat ground
+PASS Engine RPM is not below wheel RPM multiplied by gear ratio
+PASS Engine is called exactly once per fixed step
+PASS Static wheel loads sum to mg
+PASS No runtime Console errors

@@ -1,0 +1,7 @@
+Kenney Car Kit 3.1 — kart-oodi.fbx, wheel-racing.fbx and colormap.png.
+Source: https://kenney.nl/assets/car-kit
+Author: Kenney (https://kenney.nl)
+License: Creative Commons CC0 1.0; original text: Kenney-License.txt.
+Adaptation: imported into Unity URP, assigned original palette, rescaled the
+visual model, placed wheel meshes under steering/rolling pivots. Visuals have
+no independent Rigidbody; handling is calculated by the educational tyre model.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-labelledby="title description">
   <title id="title">Unity Physics Lab</title>
-  <desc id="description">Три практики: баллистика, дрон и самолёт.</desc>
+  <desc id="description">Четыре практики: баллистика, дрон, самолёт и картинг.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102838"/><stop offset="1" stop-color="#1b4858"/></linearGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#88d6db" stroke-opacity=".09"/></pattern>
@@ -10,9 +10,10 @@
   <rect x="64" y="58" width="58" height="5" rx="2" fill="#edb94e"/>
   <text x="64" y="113" fill="#8bdde0" font-family="Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="4">C# · UNITY · PHYSICS</text>
   <text x="61" y="185" fill="#fff5df" font-family="Segoe UI,Arial,sans-serif" font-size="60" font-weight="700">Unity Physics Lab</text>
-  <text x="64" y="231" fill="#c1d9df" font-family="Segoe UI,Arial,sans-serif" font-size="23">Три практики по игровой физике</text>
+  <text x="64" y="231" fill="#c1d9df" font-family="Segoe UI,Arial,sans-serif" font-size="23">Четыре практики по игровой физике</text>
   <g font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#edb94e">
     <text x="64" y="299">01 / БАЛЛИСТИКА</text><text x="293" y="299">02 / ДРОН</text><text x="462" y="299">03 / САМОЛЁТ</text>
+    <text x="668" y="299">04 / КАРТИНГ</text>
   </g>
   <g fill="none" stroke="#8bdde0" stroke-width="3">
     <path d="M887 254Q1002 75 1105 180" stroke-dasharray="9 9" opacity=".8"/>
