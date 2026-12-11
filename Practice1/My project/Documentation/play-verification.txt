@@ -1,0 +1,16 @@
+PASS target population cap
+PASS target mass, radius, collider, horizontal flight
+PASS target mass, radius, collider, horizontal flight
+PASS target mass, radius, collider, horizontal flight
+PASS target mass, radius, collider, horizontal flight
+PASS target mass, radius, collider, horizontal flight
+PASS target mass, radius, collider, horizontal flight
+PASS W/D movement and E rotation via Input System
+PASS Space fires exact mass and radius from preview
+PASS next pair is rolled immediately after firing
+PASS real ground landing error=0,2869 m; ground does not count as a hit
+PASS real projectile/target collision counts once and marks target
+PASS duplicate contact rejected
+PASS hit target is removed
+PASS missed target lifetime expires
+PASS R resets cannon and counters

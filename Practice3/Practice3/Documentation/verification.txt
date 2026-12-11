@@ -1,0 +1,19 @@
+PASS Four AeroSurface and one Rigidbody
+PASS 500 kg; explicit center of mass and inertia
+PASS Input Action Map Plane with four axes
+PASS Stall curve: CL 1,361 -> 0,359; CD 0,155 -> 0,592
+PASS Lift is perpendicular to point airflow
+PASS Drag opposes point airflow
+PASS Point velocity includes angular motion of the tail
+PASS Real Input System axes read S/D/E/Shift
+PASS Throttle lever remains at selected setting
+PASS Runway takeoff: height=233,59m; speed=28,05m/s; z=856,9m
+PASS Straight ground run without yaw/roll input: lateral=0,730m
+PASS Controls released: bank=0,00deg; pitch=-1,30deg; speed=29,43m/s; max angular rate=0,009
+PASS Cruise load factor=0,994g
+PASS Right roll from differential lift: bank=9,55deg
+PASS Right rudder turns nose right: heading=8,05deg
+PASS Real stall: seen=True; min speed=10,51; max effective AoA=33,78; min vertical=-1,95
+PASS Recovery nose down + power: speed=27,42; effective AoA=5,31; pitch=1,57; y=225,17
+PASS Recovery arrests descent: vertical=0,60m/s
+PASS No runtime Console errors

@@ -1,0 +1,7 @@
+Drone by NateGazzard, from Poly Pizza:
+https://poly.pizza/m/DNbUoMtG3H
+Licensed under Creative Commons Attribution 3.0 Unported:
+https://creativecommons.org/licenses/by/3.0/
+
+Adapted for Practice 2: converted GLB to FBX, extracted the original
+palette, rescaled and centered the model, and animated the four rotors in Unity.

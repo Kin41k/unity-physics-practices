@@ -1,0 +1,73 @@
+# Публикуем только исходные Unity-проекты и документацию.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+!/Practice1/
+!/Practice2/
+!/Practice3/
+
+/Practice1/*
+!/Practice1/My project/
+/Practice2/*
+!/Practice2/Practice2/
+/Practice3/*
+!/Practice3/Practice3/
+
+/Practice1/My project/*
+!/Practice1/My project/Assets/
+!/Practice1/My project/Packages/
+!/Practice1/My project/ProjectSettings/
+!/Practice1/My project/Documentation/
+/Practice2/Practice2/*
+!/Practice2/Practice2/Assets/
+!/Practice2/Practice2/Packages/
+!/Practice2/Practice2/ProjectSettings/
+!/Practice2/Practice2/Documentation/
+/Practice3/Practice3/*
+!/Practice3/Practice3/Assets/
+!/Practice3/Practice3/Packages/
+!/Practice3/Practice3/ProjectSettings/
+!/Practice3/Practice3/Documentation/
+!/Practice3/Practice3/.gitignore
+
+# Пакеты Unity восстановятся по manifest и lock; локальные инструменты разработки не нужны.
+**/Packages/*
+!**/Packages/manifest.json
+!**/Packages/packages-lock.json
+/Practice1/My project/Assets/Editor/UnityMcpBootstrap.cs
+/Practice1/My project/Assets/Editor/UnityMcpBootstrap.cs.meta
+
+# Кэши, сборки, логи и настройки конкретного компьютера.
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/.vs/
+**/.idea/
+**/.vscode/
+**/.git/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.log
+*.tmp
+*.pidb
+*.pdb
+*.mdb
+.DS_Store
+Thumbs.db
+
+# Локальные журналы и копии заданий не относятся к исходному коду.
+**/Documentation/Downloads/
+**/Documentation/mcp-connection.txt
+**/Documentation/player-startup.txt
+**/Documentation/editor-error.txt
+**/Documentation/Assignment.txt
+**/Documentation/ПР3.txt
+**/Documentation/scene-build.txt

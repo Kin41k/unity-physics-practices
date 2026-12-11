@@ -1,0 +1,22 @@
+Unity 6000.3.28f1; dt=0,010s
+PASS Hover 4 s: drift=0,0000 m, tilt=0,000°
+PASS One Rigidbody and six gates
+PASS Space 1 s: rise=2,199 m
+PASS W 1.25 s: travel=1,375 m
+PASS A 0.6 s: 21,063°; after 4 s: 0,000°
+PASS E gives yaw without appreciable tilt
+PASS T disables stabilization
+PASS Without auto-level: tilt persists at 69,32°
+PASS T re-enables stabilization
+PASS Skipping first gate does not count
+PASS Backward crossing does not count
+PASS Partial entry does not count
+PASS Count only when hull has fully cleared
+PASS Swept hull clipping frame is rejected
+PASS Full retreat permits clean retry
+PASS Real BoxCollider contact blocks score: 1 contact(s)
+PASS Physics-only demo: gates=1,2,3,4,5,6, contacts=0, faults=0, time=16,690s
+PASS Timer stops at the finish
+PASS R resets run, timer and pose
+PASS Manual keyboard-only flight: gates=1,2,3,4,5,6, contacts=0, faults=0, time=16,270s
+PASS No runtime Console errors
