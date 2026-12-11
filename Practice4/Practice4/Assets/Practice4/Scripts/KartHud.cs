@@ -38,14 +38,13 @@ namespace SimulationCourse.Practice4
             float scale = Mathf.Min(Screen.width / 1280f, Screen.height / 720f);
             GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1));
             float w = Screen.width / scale, h = Screen.height / scale;
-            Panel(20, 20, 285, 250, Ink); Panel(20, 20, 285, 3, Pink);
+            Panel(20, 20, 285, 218, Ink); Panel(20, 20, 285, 3, Pink);
             Label(36, 31, 255, "ПРАКТИКА 04  /  KART LAB", small);
-            Label(36, 53, 250, "Сцепление решает", title);
-            Label(36, 91, 250, $"{Kart.Speed * 3.6f:0} км/ч", number);
-            Label(36, 132, 250, $"{Kart.Speed:0.0} м/с  ·  {Kart.Engine.Rpm:0} RPM", text);
-            Label(36, 164, 250, $"Момент двигателя  {Kart.Engine.DriveTorque:0.0} Н·м", text);
-            Label(36, 195, 250, $"Задняя ось Fx   {Kart.RearFx:+0;-0;0} Н", text);
-            Label(36, 225, 250, $"Передняя ось Fy   {Kart.FrontFy:+0;-0;0} Н", text);
+            Label(36, 59, 250, $"{Kart.Speed * 3.6f:0} км/ч", number);
+            Label(36, 100, 250, $"{Kart.Speed:0.0} м/с  ·  {Kart.Engine.Rpm:0} RPM", text);
+            Label(36, 132, 250, $"Момент двигателя  {Kart.Engine.DriveTorque:0.0} Н·м", text);
+            Label(36, 163, 250, $"Задняя ось Fx   {Kart.RearFx:+0;-0;0} Н", text);
+            Label(36, 193, 250, $"Передняя ось Fy   {Kart.FrontFy:+0;-0;0} Н", text);
             Panel(w - 267, 20, 247, 215, Ink); Panel(w - 267, 20, 247, 3, Cyan);
             Label(w - 251, 33, 217, "ШИНЫ  /  v_lat, м/с", small);
             string[] names = { "ПЕРЕД Л", "ПЕРЕД П", "ЗАД Л", "ЗАД П" };
@@ -58,15 +57,15 @@ namespace SimulationCourse.Practice4
             }
             Label(w - 251, 207, 210, Kart.Handbrake ? "РУЧНИК: ЗАДНИЕ Cα = 0" : "СЦЕПЛЕНИЕ: ОБЫЧНОЕ", small);
             // RPM-график: текущая точка на той же AnimationCurve, которая используется физикой.
-            Panel(20, 282, 285, 102, Ink);
-            Label(36, 291, 250, $"Кривая момента  /  газ {Kart.Engine.ActualThrottle * 100:0}%", small);
+            Panel(20, 250, 285, 102, Ink);
+            Label(36, 259, 250, $"Кривая момента  /  газ {Kart.Engine.ActualThrottle * 100:0}%", small);
             for (int i = 0; i < 65; i++)
             {
                 float rpm = i / 64f * Kart.Config.MaxRpm;
                 float torque = Mathf.Clamp01(Kart.Config.TorqueCurve.Evaluate(rpm) / 50f);
-                Panel(37 + i * 3.85f, 367 - torque * 43, 3, 3, Cyan);
+                Panel(37 + i * 3.85f, 335 - torque * 43, 3, 3, Cyan);
             }
-            Panel(37 + Mathf.Clamp01(Kart.Engine.Rpm / Kart.Config.MaxRpm) * 247, 323, 2, 48, Pink);
+            Panel(37 + Mathf.Clamp01(Kart.Engine.Rpm / Kart.Config.MaxRpm) * 247, 291, 2, 48, Pink);
             string status = Kart.Handbrake ? "ЗАНОС / РУЧНИК — ОТПУСТИ SPACE ДЛЯ ВОССТАНОВЛЕНИЯ СЦЕПЛЕНИЯ"
                 : Kart.Engine.Rpm > Kart.Config.MaxRpm * 0.94f ? "КРАСНАЯ ЗОНА — ОГРАНИЧИТЕЛЬ УМЕНЬШАЕТ МОМЕНТ" : "ГАЗ, РУЛЬ И ТОРМОЗ — СИЛЫ ПРИЛОЖЕНЫ В ТОЧКАХ ШИН";
             if (!string.IsNullOrEmpty(Kart.DemoLabel)) status = Kart.DemoLabel + "  ·  " + status;

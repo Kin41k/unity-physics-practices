@@ -87,10 +87,10 @@ public static class KartCourseBuilder
         B("Grandstand canopy", new Vector3(164.5f, 8, 55), new Vector3(13, 0.35f, 37), white);
         foreach (float z in new[] { 38f, 72f }) B("Canopy post", new Vector3(159, 4, z), new Vector3(0.35f, 8, 0.35f), navy);
         Sign("KART LAB\nNEON PARK", new Vector3(210, 3.8f, -23), 180, pink);
-        var course = root.gameObject.AddComponent<KartCourse>(); course.Route = path.ToArray();
+        root.gameObject.AddComponent<KartCourse>();
     }
 
-    // Точки прямых/дуг нужны и генератору, и мини-карте в игре.
+    // Точки прямых и дуг задают центральную линию дорожной сетки.
     private static void Line(List<Vector3> p, Vector3 a, Vector3 b)
     {
         int n = Mathf.CeilToInt(Vector3.Distance(a, b) / 3);

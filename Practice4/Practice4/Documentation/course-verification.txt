@@ -9,5 +9,5 @@ PASS Landing stays upright: position=(229.97, 0.20, 145.99); up=1,000
 PASS Slalom free lane at x=225: passed obstacle
 PASS Slalom free lane at x=235: passed obstacle
 PASS Slalom barrier stops chassis: z=36,38
-PASS Hairpin entry permits handbrake drift: rear slip=4,22 m/s
-PASS Hairpin drift stays upright and grip returns: rear slip=0,04 m/s
+PASS Hairpin entry permits handbrake drift: rear slip=4,37 m/s
+PASS Hairpin drift stays upright and grip returns: rear slip=0,03 m/s
